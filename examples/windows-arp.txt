@@ -1,0 +1,5 @@
+Interface: 192.168.50.10 --- 0x8
+  Internet Address      Physical Address      Type
+  192.168.50.1          aa-bb-cc-00-00-01     dynamic
+  192.168.50.20         aa-bb-cc-00-00-20     dynamic
+

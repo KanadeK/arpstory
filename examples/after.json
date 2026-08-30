@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-08-30T12:30:00Z",
+  "source": "synthetic-after",
+  "observations": [
+    {"ip": "192.168.50.1", "mac": "aa:bb:cc:00:00:01", "hostname": "router", "interface": "192.168.50.10"},
+    {"ip": "192.168.50.21", "mac": "aa:bb:cc:00:00:20", "hostname": "nas", "interface": "192.168.50.10"},
+    {"ip": "192.168.50.31", "mac": "aa:bb:cc:00:00:31", "hostname": "laptop", "interface": "192.168.50.10"},
+    {"ip": "192.168.50.44", "mac": "aa:bb:cc:00:00:44", "hostname": "printer", "interface": "192.168.50.10"}
+  ]
+}
+
